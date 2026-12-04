@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário de Inscrição</title>
+</head>
+<body>
+
+    <h1>Formulario de Inscrição</h1>
+
+    <form>
+
+        <label>Nome:</label><br>
+        <input type="text" name="nome"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email"><br><br>
+
+        <label>WhatsApp:</label><br>
+        <input type="tel" name="whatsapp"><br><br>
+
+        <label>Área de atuação</label><br>
+
+        <input type="radio" name="area" value="desenvolvimento">
+        Desenvolvimento
+
+        <input type="radio" name="area" value="qa">
+        Quality Assurance (QA)
+
+        <input type="radio" name="area" value="dados" checked>
+        Análise de Dados
+
+        <input type="radio" name="area" value="infraestrutura">
+        Infraestrutura
+
+        <br><br>
+
+        <label>Observações</label><br>
+
+        <textarea name="observacoes" rows="3" cols="30"></textarea>
+
+        <br><br>
+
+        <input type="checkbox" name="novidades" checked>
+        "Desejo receber novidades e ofertas por email."
+
+        <br>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,288 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: #333333;
+    background-color: #ffffff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #14365d;
+    color: #ffffff;
+    padding: 15px 0;
+}
+
+.header-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 24px;
+}
+
+.logo span {
+    font-size: 13px;
+    color: #cbd5e1;
+}
+
+.menu-lista {
+    list-style: none;
+}
+
+.menu-lista li {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.menu-lista a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+.menu-lista a:hover {
+    background-color: #1e4e85;
+}
+
+/* Banner Principal */
+.banner {
+    background-color: #1d4ed8;
+    color: #ffffff;
+    padding: 60px 0;
+    text-align: left;
+}
+
+.banner h2 {
+    font-size: 32px;
+    max-width: 600px;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    font-size: 16px;
+    max-width: 550px;
+    margin-bottom: 25px;
+}
+
+.btn-destaque {
+    display: inline-block;
+    background-color: #06b6d4;
+    color: #0f172a;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 24px;
+    border-radius: 25px;
+}
+
+.btn-destaque:hover {
+    background-color: #22d3ee;
+}
+
+/* Seções Gerais */
+.secao {
+    padding: 50px 0;
+}
+
+.secao-alternativa {
+    background-color: #f4f7fa;
+}
+
+.titulo-secao {
+    font-size: 26px;
+    color: #14365d;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Cards de Cursos (Display Flex + Box Model) */
+.cursos-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.curso-card {
+    background-color: #ffffff;
+    border: 1px solid #dce4ec;
+    border-radius: 8px;
+    padding: 25px;
+    width: 32%;
+}
+
+.curso-card h3 {
+    color: #14365d;
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.curso-card p {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.lista-info-curso {
+    padding-left: 20px;
+    font-size: 13px;
+    color: #475569;
+}
+
+.lista-info-curso li {
+    margin-bottom: 6px;
+}
+
+/* Seção Sobre */
+.sobre-grid {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.sobre-texto, .sobre-imagem {
+    width: 50%;
+}
+
+.sobre-texto .titulo-secao {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.lista-beneficios {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+.lista-beneficios li {
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #1e293b;
+}
+
+.placeholder-img {
+    background-color: #cbd5e1;
+    color: #334155;
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    border: 2px dashed #94a3b8;
+}
+
+/* Tabela de Cursos */
+.tabela-cursos {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+.tabela-cursos th, .tabela-cursos td {
+    border: 1px solid #cbd5e1;
+    padding: 14px;
+    text-align: left;
+}
+
+.tabela-cursos th {
+    background-color: #14365d;
+    color: #ffffff;
+}
+
+.tabela-cursos tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+/* Formulário de Contato */
+.contato-grid {
+    display: flex;
+    gap: 40px;
+}
+
+.contato-info {
+    width: 35%;
+}
+
+.contato-info .titulo-secao {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.formulario-interesse {
+    width: 65%;
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #dce4ec;
+    border-radius: 8px;
+}
+
+.campo-grupo {
+    margin-bottom: 15px;
+}
+
+.campo-grupo label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.campo-grupo input,
+.campo-grupo select,
+.campo-grupo textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.btn-enviar {
+    background-color: #1d4ed8;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-enviar:hover {
+    background-color: #1e40af;
+}
+
+/* Rodapé */
+footer {
+    background-color: #0f294a;
+    color: #ffffff;
+    padding: 30px 0;
+    text-align: center;
+    font-size: 14px;
+}
+
+.footer-info p {
+    margin-bottom: 6px;
+}
+
+.copyright {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #1e40af;
+    font-size: 12px;
+    color: #94a3b8;
+}
